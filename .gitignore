@@ -1,0 +1,8 @@
+# RansSim-Pro Gitignore
+Keys/
+Keys_v2/
+TestFiles/
+*.log
+*.ranssim
+.DS_Store
+Thumbs.db
